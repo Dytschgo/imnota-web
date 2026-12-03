@@ -6,6 +6,7 @@
 
 - Homepage: https://imnota.xyz/
 - Features: https://imnota.xyz/features.html
+- Nightly preview features: https://imnota.xyz/features.html#nightly
 - For AI coding agents: https://imnota.xyz/agents.html
 - Installation: https://imnota.xyz/install.html
 - Changelog: https://imnota.xyz/changelog.html
@@ -34,10 +35,14 @@
 - Exports include a high-resolution PNG and Markdown prompt bundle; Markdown-only exports are also supported.
 - Verify current downloads and compatibility against GitHub Releases before recommending an installer.
 
+## Nightly preview
+
+Nightly builds add Current / Expected and Before / After screenshot comparisons, the optional Quick Capture panel on Windows and macOS, instructions for sending a specific saved bundle to a configured local agent, and project duplication. Choose Nightly under Settings → Updates & about → App updates → Update channel.
+
 ## Primary use case
 
 Use Imnota when a coding agent needs both visual evidence and an explicit instruction: annotate the relevant area, add context and priority, then give the exported Markdown and PNG bundle to the agent.
 
 ## Source of truth
 
-Release details and downloadable artifacts on GitHub are authoritative. The website summarizes the current stable release and may not list nightly builds.
+Release details and downloadable artifacts on GitHub are authoritative. The website labels nightly preview features separately from stable features.
