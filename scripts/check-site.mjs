@@ -303,6 +303,15 @@ assert.equal(
 assert.match(await page.locator("#v0-2-5").innerText(), /schema 4/);
 assert.match(await page.locator("#v0-2-5").innerText(), /Text-only/);
 await page.goto(baseURL);
+await page.getByRole("link", { name: /Nightly preview/ }).click();
+assert.equal(new URL(page.url()).pathname, "/features.html");
+assert.equal(new URL(page.url()).hash, "#nightly");
+assert.equal(await page.locator("#nightly dt").count(), 4);
+assert.match(
+  await page.locator("#nightly").innerText(),
+  /Update channel to Nightly/,
+);
+await page.goto(baseURL);
 await page.locator('.desktop-nav a[href="features.html"]').click();
 assert.equal(new URL(page.url()).pathname, "/features.html");
 await page.locator('.desktop-nav a[href="changelog.html"]').click();
